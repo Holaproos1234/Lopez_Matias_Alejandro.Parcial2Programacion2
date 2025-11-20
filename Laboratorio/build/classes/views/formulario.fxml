@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="551.0" xmlns="http://javafx.com/javafx/25" fx:controller="controllers.FormularioController" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label layoutX="135.0" layoutY="45.0" text="Tipo:" />
+      <ChoiceBox fx:id="cbTipo" layoutX="215.0" layoutY="40.0" onAction="#onTipoCambiado" prefWidth="150.0" />
+      <Label layoutX="107.0" layoutY="84.0" text="Numero de Serie:" />
+      <TextField fx:id="txtNumeroSerie" layoutX="215.0" layoutY="80.0" />
+      <Label layoutX="125.0" layoutY="124.0" text="Nombre:" />
+      <TextField fx:id="txtNombre" layoutX="215.0" layoutY="120.0" />
+      <Label layoutX="128.0" layoutY="164.0" text="Bateria:" />
+      <TextField fx:id="txtBateria" layoutX="215.0" layoutY="160.0" />
+      <Label fx:id="lblDatoExtra" layoutX="76.0" layoutY="185.0" prefHeight="64.0" prefWidth="171.0" text="Dato extra:" />
+      <TextField fx:id="txtDatoExtra" layoutX="215.0" layoutY="205.0" />
+      <Button fx:id="btnAceptar" layoutX="128.0" layoutY="280.0" mnemonicParsing="false" onAction="#aceptar" prefHeight="39.0" prefWidth="89.0" text="Aceptar" />
+      <Button fx:id="btnCancelar" layoutX="320.0" layoutY="280.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="39.0" prefWidth="89.0" text="Cancelar" />
+   </children>
+</AnchorPane>

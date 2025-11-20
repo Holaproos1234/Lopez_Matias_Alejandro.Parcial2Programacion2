@@ -1,0 +1,37 @@
+[
+  {
+    "capacidadCarga": 0.0,
+    "numeroSerie": 123,
+    "nombre": "Juan",
+    "bateria": 35,
+    "tipo": "Industrial"
+  },
+  {
+    "capacidadCarga": 0.0,
+    "numeroSerie": 4352,
+    "nombre": "safasf",
+    "bateria": 50,
+    "tipo": "Industrial"
+  },
+  {
+    "capacidadCarga": 0.0,
+    "numeroSerie": 15,
+    "nombre": "Juan",
+    "bateria": 100,
+    "tipo": "Industrial"
+  },
+  {
+    "capacidadCarga": 0.0,
+    "numeroSerie": 12,
+    "nombre": "dasdfa",
+    "bateria": 30,
+    "tipo": "Industrial"
+  },
+  {
+    "capacidadCarga": 50.0,
+    "numeroSerie": 15,
+    "nombre": "saf",
+    "bateria": 12,
+    "tipo": "Industrial"
+  }
+]
